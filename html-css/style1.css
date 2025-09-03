@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+p{
+    color: blue;
+    font-family: Arial;
+}
+.p_class{
+    font-size: 30px;
+    background-color: yellow;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#p_id{
+    font-size: 20px;
+    background-color: lightblue;
+    color: red;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.border-padding{
+    background-color: lightgreen;
+    padding: 20px; // ringht, left, top, bottom = 20px
+    
+}
+.border-padding h3{
+    border: 5px solid orange; 
+    
+}
+
+#border-radius{
+    border: 5px solid purple;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: lightgrey;
+    width: 300px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+
+#text-style h3{
+   text-align: center;
+   font-size: 25px;
+   font-weight: bold;
+   color: brown;
+}
+#text-style p{
+    color: black;
+    margin: 10px 0;
+    font-weight:700
+}
+#text-style a{
+    text-decoration: none;
+    color: darkblue;
+    font-size: 20px;
+}
+#text-style a:hover{
+    text-decoration: underline;
+    color: red;
+}
+
+
+.display{
+    background-color: lightyellow;
+    
+}
+.display .box1{
+    background-color: lightcoral;
+    display:black;
+}
+.display .box2{
+    background-color: lightcoral;
+    display:inline;
+    
+}
+.display .box3{
+    background-color: lightcoral;
+    display:inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+}
+
+.display ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+      box-shadow: 0px 5px 10px 0px #aaa;
+      margin-bottom:50px
+}
+.display ul li{
+    font-size: 20px;
+   transition: color 0.3s ease-in-out;
+}
+.display ul li:hover {
+    color: #117964;
+}
+
+.position{
+    background-color: lightblue;
+   
+}
+.position .relative{
+   
+    height: 100px;
+    background-color: pink;
+    left: 50px;
+    top: 3px;
+    position: relative;
+
+}
+.position .absolute{
+    height: 20px;
+    background-color: orange;
+    top: 270px;
+    position: absolute;
+}
+
+.position .fixed{
+    position: fixed;
+    background-color: purple;
+    width: 100%;
+    bottom: 0;
+    height: 50px;
+    color: white;
+    text-align: center;
+    line-height: 20px;
+}
+.position .sticky{
+    position: sticky;
+    top: 0;
+    background-color: green;
+    color: white;
+}
+.position .static{
+    position: static;
+    background-color: brown;
+    color: white;
+    margin-top: 20px;
+    padding: 10px;
+    margin-bottom: 50px;
+}
